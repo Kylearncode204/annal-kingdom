@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "acorn": "^8.17.0",
+    "firebase": "^12.16.0"
+  }
+}
